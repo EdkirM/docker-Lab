@@ -1,0 +1,6 @@
+.env
+notes_backup.sql
+node_modules/
+dist/
+.DS_Store
+npm-debug.log*
